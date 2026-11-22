@@ -105,9 +105,7 @@ Ao rodar o script, as pastas abaixo são criadas automaticamente dentro da pasta
 Rodado em R 4.5.2 (Windows 11). As versões dos pacotes estão em `sessionInfo.txt`.
 
 ## Autoria e uso de IA
-Usei o Claude como apoio, seguindo as orientações da disciplina, em uma única conversa. A IA atuou como tutora, mentora ou ferramenta, nunca como autora: a pergunta, as escolhas econométricas, a interpretação dos resultados e o texto são meus.
-
-Como tutora e mentora, ajudou a testar a clareza e a viabilidade da pergunta, a montar a estratégia de busca de artigos (sem listar referências), a explicar funções e erros do R com exemplos genéricos e a depurar o código. Como mentora, comentou o que produzi primeiro: a narrativa da revisão, a escolha de controles, forma funcional e método, os critérios de amostra, os testes de diagnóstico, as limitações e a argumentação do relatório. Como ferramenta, identificou bases candidatas, escreveu o código de download e importação, sugeriu a estrutura de seções, revisou a gramática sem alterar o conteúdo e ajudou na formatação ABNT e no repositório.
+Em conformidade com as orientações da disciplina, utilizou-se inicialmente o chatbot da disciplina (disponível em: <https://caiodesouzacastro.github.io/ChatBot/>) para avaliar a viabilidade da pergunta de pesquisa. Na sequência, empregou-se o Claude (Anthropic) como tutor, mentor e ferramenta, e não como autor, sendo a pergunta de pesquisa, as escolhas econométricas e a interpretação dos resultados de responsabilidade dos autores. A ferramenta auxiliou na recomendação de onde buscar por artigos, na compreensão e correção do código em R e na discussão dos controles, da amostra, dos diagnósticos e das limitações. Além disso, escreveu o código de download dos dados, sugeriu a estrutura das seções, comentou os rascunhos, apontou lacunas de argumento e inconsistências, corrigiu a gramática, aplicou a formatação ABNT e auxiliou na elaboração do repositório no GitHub (estruturação das pastas, commits e correções do README). Todos os números foram conferidos pelos autores com as saídas do script, e a conversa completa encontra-se no Apêndice A.
 
 ## Autor
 
